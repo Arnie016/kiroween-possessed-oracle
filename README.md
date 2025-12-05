@@ -33,16 +33,16 @@ Like the biblical omen, mysterious handwriting appears before you - but this tim
 
 ## 🧟 The Frankenstein Factor
 
-We stitched together 6 incompatible technologies to create literal "writing on the wall":
+We stitched together 6 incompatible technologies:
 
-1. **Computer Vision** - Browser camera for page detection
-2. **Modal Serverless** - Cloud AI processing
-3. **ElevenLabs Voice AI** - Emotional text-to-speech
-4. **Anthropic Claude** - Creative narrative generation
-5. **Canvas API** - Real-time handwriting simulation
-6. **React/Framer Motion** - Character animation & glitch effects
+1. **Computer Vision** - Browser MediaDevices API for camera/page detection
+2. **Modal Serverless** - Cloud AI processing without infrastructure
+3. **ElevenLabs Voice AI** - Emotional text-to-speech with voice modulation
+4. **Anthropic Claude** - Creative narrative generation with dark twists
+5. **Framer Motion** - Advanced animations for handwriting simulation & glitch effects
+6. **React/TypeScript** - Interactive character with state-based transformations
 
-These don't naturally integrate, but we made them work together to create a living, breathing (and very sarcastic) oracle experience.
+These don't naturally integrate - CV runs in browser, AI runs serverless, voice synthesis requires API orchestration, and real-time character animation needs complex state management. We "stitched" them into one living, breathing (and very sarcastic) oracle experience.
 
 ## 🚀 Quick Start
 
@@ -123,7 +123,7 @@ Created `.kiro/specs/oracle-reading-format.md` to define the structured JSON for
 - **Backend**: Modal (serverless Python)
 - **AI**: Anthropic Claude (narrative), ElevenLabs (voice)
 - **Computer Vision**: Browser MediaDevices API
-- **Canvas**: HTML5 Canvas for handwriting
+- **Animation**: Framer Motion for handwriting simulation & character effects
 
 ## 📖 Documentation
 

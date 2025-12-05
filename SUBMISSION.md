@@ -7,12 +7,12 @@
 ### The Chimera
 We stitched together seemingly incompatible technologies into one haunting experience:
 
-1. **Computer Vision** (page detection) 
-2. **Modal Serverless** (AI generation + voice synthesis)
-3. **ElevenLabs Voice AI** (text-to-speech with emotion)
-4. **Anthropic Claude** (narrative generation)
-5. **React/Next.js** (interactive character animation)
-6. **Canvas API** (handwriting simulation)
+1. **Computer Vision** (browser MediaDevices API for page detection) 
+2. **Modal Serverless** (cloud AI processing without infrastructure)
+3. **ElevenLabs Voice AI** (text-to-speech with emotional modulation)
+4. **Anthropic Claude** (creative narrative generation with dark twists)
+5. **React/Next.js** (interactive character with state-based animations)
+6. **Framer Motion** (advanced animations for handwriting simulation & glitch effects)
 
 The "Frankenstein" factor: Combining real-time CV, serverless AI, voice synthesis, and interactive character animation into a cohesive fortune-telling experience that breaks the fourth wall.
 
