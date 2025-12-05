@@ -1,0 +1,12 @@
+{
+  "name": "Generate Video Outline on Release",
+  "description": "When a git tag is created (release), auto-generate a 3-minute video outline for submission",
+  "trigger": {
+    "type": "manual",
+    "description": "Run this manually before recording your demo video"
+  },
+  "action": {
+    "type": "agent_message",
+    "message": "Generate a production-ready 3-minute video outline for Kiroween submission:\n\n1. Analyze current .kiro folder contents (specs, hooks, steering)\n2. Review implemented features in src/\n3. Check Modal backend capabilities\n4. Create timestamped script (0:00-3:00) that:\n   - Opens with 10-second hook\n   - Shows .kiro folder in 15 seconds (CRITICAL for judges)\n   - Demonstrates live app (camera → reading → twist)\n   - Explains Frankenstein stack (vision + AI + voice + animation)\n   - Highlights Kiro usage (specs, hooks, steering)\n5. Include B-roll suggestions\n6. Add text overlay recommendations\n7. Suggest thumbnail ideas\n\nSave to DEMO_VIDEO_OUTLINE.md with exact timestamps and talking points."
+  }
+}

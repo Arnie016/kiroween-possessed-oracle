@@ -1,0 +1,11 @@
+{
+  "name": "Generate Haunting Report on Agent Completion",
+  "description": "After any agent execution completes, generate a 'Haunting Report' changelog showing what changed",
+  "trigger": {
+    "type": "on_agent_completion"
+  },
+  "action": {
+    "type": "agent_message",
+    "message": "Generate a 'Haunting Report' for this session:\n\n1. List files created/modified with spooky descriptions\n2. Summarize key changes in mystical language\n3. Note any safety rule violations or spec deviations\n4. Suggest next steps in oracle-speak\n5. Save to .kiro/reports/haunting-report-[timestamp].md\n\nExample format:\n# 🎃 Haunting Report\n**The spirits have altered the code...**\n- Modified: `app.py` - The oracle's voice grows stronger\n- Created: `new-component.tsx` - A new vessel for the spirits\n**Warnings from the void:** [any issues]\n**The spirits suggest:** [next steps]"
+  }
+}

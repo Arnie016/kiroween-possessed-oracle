@@ -1,0 +1,12 @@
+{
+  "name": "Generate Demo Script on Spec Save",
+  "description": "When oracle-reading-format.md is saved, auto-generate updated demo script and README examples",
+  "trigger": {
+    "type": "on_save",
+    "file_pattern": ".kiro/specs/oracle-reading-format.md"
+  },
+  "action": {
+    "type": "agent_message",
+    "message": "The oracle reading spec was just updated. Please:\n\n1. Update DEMO_SCRIPT.md with a 3-minute video outline that showcases the new spec format\n2. Update README.md examples to match the new input/output schema\n3. Generate 2 sample readings (one mystical, one ominous) following the new spec\n4. Update API documentation if the schema changed\n\nFocus on making the spec changes visible to judges."
+  }
+}
